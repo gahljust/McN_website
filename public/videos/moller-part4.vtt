@@ -1,0 +1,108 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:05.290
+MOLLER, part four: Cherenkov detectors.
+
+00:00:06.240 --> 00:00:10.950
+MOLLER's main detectors are
+called thin quartz detectors.
+
+00:00:12.250 --> 00:00:17.290
+They are built from quartz tiles,
+where Cherenkov radiation is made.
+
+00:00:17.740 --> 00:00:23.000
+And photomultiplier tubes, or
+PMTs, which collect the light.
+
+00:00:24.450 --> 00:00:26.410
+As part three showed,
+
+00:00:26.450 --> 00:00:30.770
+a charged particle can travel
+faster than light does in quartz.
+
+00:00:31.320 --> 00:00:35.270
+When it does, it makes
+Cherenkov radiation.
+
+00:00:36.080 --> 00:00:40.480
+That is what a scattered electron
+does as it crosses the tile.
+
+00:00:41.280 --> 00:00:46.150
+Its Cherenkov light is a mix of
+ultraviolet and visible light.
+
+00:00:48.370 --> 00:00:52.050
+This light travels around
+inside the quartz.
+
+00:00:52.890 --> 00:00:54.830
+The quartz is polished smooth,
+
+00:00:54.870 --> 00:00:58.980
+and light hitting its surface
+from inside reflects back in.
+
+00:00:59.770 --> 00:01:02.890
+This is called total internal reflection.
+
+00:01:03.640 --> 00:01:08.270
+It works only when the light meets the
+surface at a shallow enough angle.
+
+00:01:09.020 --> 00:01:14.850
+When the light reaches the bevelled end,
+it meets it head-on, and passes through.
+
+00:01:16.600 --> 00:01:20.570
+Next, the PMT collects the light.
+
+00:01:21.120 --> 00:01:27.420
+It turns the light into electrons, and
+multiplies them into an electrical signal.
+
+00:01:28.530 --> 00:01:31.570
+More light makes a bigger signal.
+
+00:01:32.430 --> 00:01:36.750
+We record the intensity
+of this signal over time.
+
+00:01:38.700 --> 00:01:44.860
+You may remember from the earlier parts:
+the weak interaction violates parity.
+
+00:01:45.790 --> 00:01:48.280
+Here, that means a tiny change in how many
+
+00:01:48.320 --> 00:01:52.280
+electrons scatter into the
+tile, and so in the light.
+
+00:01:53.230 --> 00:01:55.820
+MOLLER flips the spin
+of its electron beam,
+
+00:01:55.860 --> 00:02:00.240
+back and forth: right-handed, left-handed.
+
+00:02:00.890 --> 00:02:04.100
+It compares the light signal each way.
+
+00:02:05.700 --> 00:02:11.200
+The difference, divided by the total,
+is the parity-violating asymmetry.
+
+00:02:11.850 --> 00:02:15.790
+It is tiny: about thirty
+parts per billion.
+
+00:02:17.340 --> 00:02:20.140
+Flip the spin, and measure
+the small change in light:
+
+00:02:20.180 --> 00:02:24.250
+that is how MOLLER's
+Cherenkov detectors work.
