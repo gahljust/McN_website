@@ -1,0 +1,233 @@
+WEBVTT
+
+00:00:00.630 --> 00:00:04.420
+MOLLER, part five: the experiment.
+
+00:00:04.570 --> 00:00:07.280
+To see a difference of about
+thirty parts per billion,
+
+00:00:07.320 --> 00:00:11.960
+MOLLER needs enormous
+numbers of electrons.
+
+00:00:12.110 --> 00:00:16.250
+Let's follow them, from
+source to detectors.
+
+00:00:17.210 --> 00:00:23.300
+MOLLER is being built at Jefferson
+Lab, in Newport News, Virginia.
+
+00:00:23.450 --> 00:00:27.650
+The lab's accelerator is
+shaped like a racetrack.
+
+00:00:27.800 --> 00:00:32.500
+It will carry the electrons
+from their source to Hall A.
+
+00:00:33.370 --> 00:00:39.680
+First, laser light knocks electrons
+out of a small gallium arsenide wafer.
+
+00:00:40.270 --> 00:00:46.760
+Their spins come out mostly lined up: the
+beam is about ninety percent polarized.
+
+00:00:46.910 --> 00:00:50.700
+An optical switch flips
+the light's handedness,
+
+00:00:50.740 --> 00:00:55.510
+and so their spin, back and
+forth: right-handed, left-handed.
+
+00:00:55.660 --> 00:00:59.060
+It will flip nearly two
+thousand times every second,
+
+00:00:59.100 --> 00:01:02.750
+dividing the beam into short time windows.
+
+00:01:03.500 --> 00:01:10.510
+Along both straight sides, superconducting
+cavities give the electrons more energy.
+
+00:01:10.660 --> 00:01:14.920
+Arcs at each end steer them
+round for another lap.
+
+00:01:15.330 --> 00:01:20.560
+After five laps, they carry about
+eleven billion electron-volts.
+
+00:01:20.980 --> 00:01:26.000
+Even on the first lap, they already
+move at almost the speed of light.
+
+00:01:31.910 --> 00:01:38.180
+The target is a tube of liquid hydrogen,
+one and a quarter metres long.
+
+00:01:38.680 --> 00:01:43.340
+Each hydrogen atom is one
+proton and one electron.
+
+00:01:43.880 --> 00:01:47.480
+Most beam electrons will
+pass straight through.
+
+00:01:47.920 --> 00:01:53.460
+Now and then, one will hit a target
+electron, and both will fly off.
+
+00:01:53.930 --> 00:01:57.110
+Sometimes one will bounce off a proton:
+
+00:01:57.150 --> 00:02:01.210
+background that MOLLER must
+measure and correct for.
+
+00:02:01.900 --> 00:02:08.570
+Next comes the collimator: a thick metal
+block with seven wedge-shaped openings.
+
+00:02:08.980 --> 00:02:13.420
+Only electrons at just the right
+small angles will get through.
+
+00:02:13.570 --> 00:02:18.950
+The unscattered beam carries on through
+a central hole, to the beam dump.
+
+00:02:19.630 --> 00:02:25.590
+Then come two magnets, each with
+seven copper coils around the beam.
+
+00:02:26.060 --> 00:02:29.100
+Their field will bend
+the scattered electrons;
+
+00:02:29.140 --> 00:02:34.100
+those that bounced off protons
+have more energy, and bend less.
+
+00:02:34.250 --> 00:02:36.890
+A long, empty pipe then
+leads to the detectors,
+
+00:02:36.930 --> 00:02:41.800
+about twenty-six and a half
+metres from the target.
+
+00:02:42.730 --> 00:02:44.570
+Why seven?
+
+00:02:45.220 --> 00:02:51.090
+The two electrons from each collision
+leave on opposite sides of the beam.
+
+00:02:51.600 --> 00:02:54.820
+With an odd number of coils,
+if one heads for a coil,
+
+00:02:54.860 --> 00:02:58.530
+its partner always flies through a gap.
+
+00:02:58.680 --> 00:03:02.460
+So no collision is lost to the coils.
+
+00:03:03.710 --> 00:03:09.190
+Two hundred and twenty-four thin quartz
+detectors form six rings around the beam.
+
+00:03:09.590 --> 00:03:12.850
+Electrons from collisions
+with electrons will
+
+00:03:12.890 --> 00:03:15.820
+land on the fifth ring, about a metre out.
+
+00:03:16.290 --> 00:03:21.960
+Those that bounced off protons will land
+closer in, mostly on the second ring.
+
+00:03:22.700 --> 00:03:26.620
+Each electron makes Cherenkov
+light in the quartz;
+
+00:03:26.660 --> 00:03:30.420
+a PMT turns it into an electrical signal.
+
+00:03:31.010 --> 00:03:35.410
+When MOLLER runs, about a
+hundred and thirty-four billion
+
+00:03:35.450 --> 00:03:39.250
+electrons will arrive every
+second: far too many to count.
+
+00:03:39.400 --> 00:03:46.000
+So each PMT will add up the light in each
+window: right-handed, then left-handed.
+
+00:03:46.750 --> 00:03:50.790
+Just behind the main
+detectors sits ShowerMax,
+
+00:03:50.830 --> 00:03:54.390
+which Doctor McNulty's
+group designs and builds.
+
+00:03:54.880 --> 00:03:58.440
+Behind it, a lead ring stops
+electrons but lets pions,
+
+00:03:58.480 --> 00:04:02.890
+heavier particles, reach
+the pion detectors.
+
+00:04:03.510 --> 00:04:08.520
+Tracking detectors will swing in only
+for low-current calibration runs,
+
+00:04:08.560 --> 00:04:11.200
+and monitors will watch the beam.
+
+00:04:12.030 --> 00:04:17.880
+MOLLER will compare the right-handed and
+left-handed signals, window after window.
+
+00:04:18.210 --> 00:04:19.910
+The difference, divided by the total,
+
+00:04:19.950 --> 00:04:25.530
+is the parity-violating asymmetry:
+about thirty parts per billion.
+
+00:04:25.920 --> 00:04:28.100
+One pair of windows is far too noisy,
+
+00:04:28.140 --> 00:04:32.670
+so MOLLER will average
+enormous numbers of pairs.
+
+00:04:32.820 --> 00:04:36.450
+As the pairs add up, the
+average will settle.
+
+00:04:49.100 --> 00:04:55.260
+MOLLER aims to measure this asymmetry five
+times more precisely than ever before.
+
+00:04:55.660 --> 00:05:00.360
+That will pin down how strongly the
+weak interaction acts on the electron.
+
+00:05:00.860 --> 00:05:04.640
+Source, accelerator, target, magnets,
+
+00:05:04.680 --> 00:05:08.200
+detectors: one long journey,
+for one tiny number.
