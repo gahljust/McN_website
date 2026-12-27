@@ -1,30 +1,42 @@
 {
   "name": "McNulty Lab",
-  "title": "Dr. McNulty's Physics Lab.",
+  "title": "Dr. McNulty's Physics Lab",
   "university": "Idaho State University",
-  "introduction": "It includes tutorials meant to give incoming students a head start on the software and hardware they will be using.",
+  "introduction": "We designed and built ShowerMax, a detector for the MOLLER experiment at Jefferson Lab. MOLLER is now getting ready for commissioning.",
   "repository": "https://github.com/gahljust/McN_website",
   "branch": "main",
   "navigation": [
     {
-      "label": "Start Here",
-      "href": "/start-here"
-    },
-    {
-      "label": "Tutorials",
-      "href": "/tutorials"
-    },
-    {
-      "label": "Lab Handbook",
-      "href": "/lab/equipment"
+      "label": "",
+      "pages": [
+        "/"
+      ]
     },
     {
       "label": "Research",
-      "href": "/research"
+      "pages": [
+        "/research/moller",
+        "/research/showermax",
+        "/lab/equipment"
+      ]
     },
     {
-      "label": "Resources",
-      "href": "/resources"
+      "label": "Tutorials",
+      "pages": [
+        "/tutorials/terminal",
+        "/tutorials/root",
+        "/tutorials/geant4",
+        "/tutorials/cad",
+        "/tutorials/3d-printing",
+        "/maintainers"
+      ]
+    },
+    {
+      "label": "",
+      "pages": [
+        "/resources",
+        "/about"
+      ]
     }
   ],
   "pages": [
@@ -47,7 +59,7 @@
     {
       "href": "/resources",
       "source": "resources.mdx",
-      "label": "Resources",
+      "label": "Links",
       "section": "",
       "legacySource": "pages/links.mdx",
       "layout": "landing"
@@ -72,16 +84,8 @@
       "href": "/lab/equipment",
       "source": "lab/equipment.mdx",
       "label": "Labs and Equipment",
-      "section": "Lab handbook",
+      "section": "Research",
       "legacySource": "pages/MOLLER/Labsandequip.mdx",
-      "layout": "article"
-    },
-    {
-      "href": "/start-here",
-      "source": "start-here.mdx",
-      "label": "Start Here",
-      "section": "",
-      "legacySource": "pages/Tutorials/Getting_started.mdx",
       "layout": "article"
     },
     {
@@ -128,23 +132,9 @@
       "href": "/maintainers",
       "source": "maintainers.mdx",
       "label": "Website Maintenance",
-      "section": "",
+      "section": "Tutorials",
       "legacySource": "pages/Tutorials/website.mdx",
       "layout": "article"
-    },
-    {
-      "href": "/tutorials",
-      "source": "tutorials/index.mdx",
-      "label": "Tutorials",
-      "section": "",
-      "layout": "landing"
-    },
-    {
-      "href": "/research",
-      "source": "research/index.mdx",
-      "label": "Research",
-      "section": "",
-      "layout": "landing"
     }
   ],
   "redirects": {
@@ -152,12 +142,59 @@
     "/MOLLER/MOLLER": "/research/moller",
     "/MOLLER/Showermax": "/research/showermax",
     "/MOLLER/Labsandequip": "/lab/equipment",
-    "/Tutorials/Getting_started": "/start-here",
+    "/Tutorials/Getting_started": "/",
     "/Tutorials/Basics/Terminal": "/tutorials/terminal",
     "/Tutorials/Basics/ROOT": "/tutorials/root",
     "/Tutorials/Basics/G4": "/tutorials/geant4",
     "/Tutorials/CAD/Basics": "/tutorials/cad",
     "/Tutorials/CAD/3Dprinting": "/tutorials/3d-printing",
-    "/Tutorials/website": "/maintainers"
-  }
+    "/Tutorials/website": "/maintainers",
+    "/start-here": "/",
+    "/tutorials": "/tutorials/terminal",
+    "/research": "/research/moller"
+  },
+  "films": [
+    {
+      "id": "showermax",
+      "name": "ShowerMax",
+      "title": "How the detector works",
+      "length": "2:41",
+      "page": "/research/showermax"
+    },
+    {
+      "id": "moller-part1",
+      "name": "MOLLER Part 1",
+      "title": "Lepton-lepton electroweak reaction",
+      "length": "1:53",
+      "page": "/research/moller"
+    },
+    {
+      "id": "moller-part2",
+      "name": "MOLLER Part 2",
+      "title": "Parity",
+      "length": "3:37",
+      "page": "/research/moller"
+    },
+    {
+      "id": "moller-part3",
+      "name": "MOLLER Part 3",
+      "title": "Cherenkov radiation",
+      "length": "2:25",
+      "page": "/research/moller"
+    },
+    {
+      "id": "moller-part4",
+      "name": "MOLLER Part 4",
+      "title": "Cherenkov detectors",
+      "length": "2:30",
+      "page": "/research/moller"
+    },
+    {
+      "id": "moller-part5",
+      "name": "MOLLER Part 5",
+      "title": "The experiment",
+      "length": "5:13",
+      "page": "/research/moller"
+    }
+  ]
 }

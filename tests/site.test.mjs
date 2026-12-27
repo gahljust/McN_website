@@ -24,6 +24,16 @@ test('every configured content route and redirect maps to a source page', () => 
   }
 })
 
+test('the side menu lists every page exactly once', () => {
+  const listed = site.navigation.flatMap(group => group.pages)
+  assert.deepEqual([...listed].sort(), site.pages.map(page => page.href).sort())
+  assert.equal(new Set(listed).size, listed.length)
+})
+
+test('addresses from the previous site version still lead somewhere', () => {
+  for (const href of ['/start-here', '/tutorials', '/research', '/links', '/Tutorials/Getting_started']) assert.ok(site.redirects[href])
+})
+
 test('search ranks a page title above a body-only mention and requires all terms', () => {
   const entries = [
     { href: '/a', title: 'Geant4', label: 'Simulation', section: '', text: 'Use ROOT to analyze the data.' },
@@ -37,13 +47,13 @@ test('search ranks a page title above a body-only mention and requires all terms
 
 test('search supports code identifiers, duplicate sections, and empty queries', () => {
   const entries = [
-    { href: '/start-here', title: 'Getting Started', label: 'Getting Started', section: '', text: '' },
+    { href: '/lab/equipment', title: 'Lab Spaces and Equipment', label: 'Labs and Equipment', section: '', text: '' },
     { href: '/tutorials/terminal#scp', title: 'Terminal', label: 'Terminal', section: 'SCP', text: 'scp daq@server:file .' },
     { href: '/tutorials/root#rec', title: 'ROOT', label: 'ROOT', section: 'Rec', text: 'det1_qdc_hr' },
   ]
   assert.equal(searchEntries(entries, 'det1_qdc_hr')[0].href, '/tutorials/root#rec')
   assert.equal(searchEntries(entries, 'scp')[0].href, '/tutorials/terminal#scp')
-  assert.deepEqual(searchEntries(entries, '   ').map(entry => entry.href), ['/start-here'])
+  assert.deepEqual(searchEntries(entries, '   ').map(entry => entry.href), ['/lab/equipment'])
 })
 
 test('the migrated content keeps legacy anchors and distinguishes ROOT from Geant4', async () => {

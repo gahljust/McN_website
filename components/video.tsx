@@ -4,7 +4,7 @@ type VideoSource = { src: string; title: string; poster?: string; captions?: str
 
 export default function Video({ video }: { video: VideoSource }) {
   return (
-    <figure className={styles.video}>
+    <figure className={styles.video} id={video.src.split('/').pop()?.replace(/\.\w+$/, '')}>
       <video controls playsInline preload="metadata" src={video.src} poster={video.poster} aria-label={video.title}>
         {video.captions ? <track kind="captions" srcLang="en" label="English" src={video.captions} /> : null}
       </video>

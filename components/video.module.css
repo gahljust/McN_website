@@ -9,8 +9,8 @@
   aspect-ratio: 16 / 9;
   height: auto;
   border: 0;
-  border-radius: 10px;
-  background: #171a1d;
+  border-radius: 4px;
+  background: #0c0c0d;
 }
 .title {
   margin-top: .6rem;
@@ -22,5 +22,4 @@
   display: block;
   margin-top: .2rem;
   font-size: .75rem;
-  opacity: .85;
 }

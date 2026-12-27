@@ -1,34 +1,27 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
-import { pages, researchPages, site, tutorialPages, type ContentPage } from '@/lib/site'
-
-function summary(page: ContentPage) {
-  const text = page.description
-  if (!text || text === page.label || text === page.title) return ''
-  return text.length >= 180 ? text.replace(/\s+\S*$/, '') + '…' : text
-}
-
-function GuideList({ entries, numbered = 0 }: { entries: ContentPage[]; numbered?: number }) {
-  const items = entries.map(page => <li key={page.href}><Link href={page.href}><span className="guide-copy"><span className="guide-title">{page.label}</span>{summary(page) && <small className="guide-description">{summary(page)}</small>}</span><ArrowRight size={17} aria-hidden="true" /></Link></li>)
-  if (!numbered) return <ul className="guide-list">{items}</ul>
-  return <ol className="guide-list guide-list-numbered" start={numbered} style={{ counterReset: `guide ${numbered - 1}` }}>{items}</ol>
-}
+import { site } from '@/lib/site'
 
 export function HomePage() {
-  return <div className="home-page">
-    <section className="home-hero page-container">
-      <div className="hero-copy"><h1>{site.title}</h1><p className="hero-introduction">{site.introduction}</p><div className="hero-actions"><Link href="/start-here" className="button button-primary">Start Here <ArrowRight size={18} aria-hidden="true" /></Link></div></div>
-      <figure className="hero-figure"><div className="hero-image"><Image src="/images/labs/cosmic_stand_2.jpg" alt="Cosmic ray stand in the ISU laboratory" width={405} height={540} sizes="(max-width: 760px) 100vw, 480px" preload /></div><figcaption>Cosmic Ray Stand</figcaption></figure>
+  return <div className="home">
+    <Image className="home-picture" src="/images/home/moller-apparatus.jpg" alt="Computer model of the MOLLER apparatus: electrons fly from the target through the magnets to the ring of detectors" width={1920} height={864} sizes="(max-width: 800px) 100vw, calc(100vw - 270px)" preload />
+    <section className="home-intro">
+      <div>
+        <h1>{site.title}</h1>
+        <p>We designed and built <Link href="/research/showermax">ShowerMax</Link>, a detector for the <Link href="/research/moller">MOLLER experiment</Link> at Jefferson Lab.</p>
+        <p>ShowerMax is finished, and MOLLER is getting ready for commissioning: switching on each part and checking that it works before the measurement begins.</p>
+      </div>
+      <div>
+        <h2>New to the lab?</h2>
+        <p>Start with the <Link href="/tutorials/terminal">Terminal tutorial</Link>, then work down the list. The tutorials introduce the software and hardware you will be using. Getting good at them takes time and practice.</p>
+      </div>
     </section>
-    <nav className="home-areas-wrap page-container" aria-label="Main areas"><ul className="guide-list home-areas">{site.navigation.filter(item => item.href !== '/start-here').map(item => <li key={item.href}><Link href={item.href}>{item.label}<ArrowRight size={17} aria-hidden="true" /></Link></li>)}</ul></nav>
+    <section className="home-films">
+      <h2>Films</h2>
+      <ul>{site.films.map(film => <li key={film.id}><Link href={`${film.page}#${film.id}`}>
+        <Image src={`/videos/${film.id}.jpg`} alt="" width={1920} height={1080} sizes="(max-width: 800px) 50vw, 33vw" />
+        <strong>{film.name}</strong><span>{film.title}, {film.length}</span>
+      </Link></li>)}</ul>
+    </section>
   </div>
-}
-
-export function TutorialIndex() {
-  return <div className="landing-page page-container"><div className="landing-heading"><h1>Tutorials</h1></div><section className="guide-group"><h2>Basics</h2><GuideList entries={tutorialPages.slice(0, 3)} numbered={1} /></section><section className="guide-group"><h2>CAD</h2><GuideList entries={tutorialPages.slice(3)} numbered={4} /></section></div>
-}
-
-export function ResearchIndex() {
-  return <div className="landing-page page-container"><div className="landing-heading"><h1>Research</h1></div><GuideList entries={[...researchPages, pages['/lab/equipment']]} /></div>
 }
