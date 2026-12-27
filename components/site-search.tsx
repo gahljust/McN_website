@@ -45,15 +45,15 @@ export function SiteSearch() {
   }
   useEffect(() => { document.getElementById(`${id}-result-${active}`)?.scrollIntoView({ block: 'nearest' }) }, [active, id, query, open])
   return <>
-    <button className="search-trigger" type="button" onClick={show} aria-label="Search the site" aria-keyshortcuts="Meta+K Control+K"><Search size={18} aria-hidden="true" /></button>
+    <button className="search-trigger" type="button" onClick={show} aria-label="Search the site" aria-keyshortcuts="Meta+K Control+K"><Search size={18} aria-hidden="true" /><span>Search</span></button>
     <dialog ref={dialog} className="search-dialog" aria-labelledby={`${id}-title`} onCancel={() => setOpen(false)} onClose={() => setOpen(false)} onClick={event => { if (event.target === event.currentTarget) close() }}>
       <div className="search-dialog-inner">
         <div className="search-dialog-header"><h2 id={`${id}-title`}>Search</h2><button type="button" className="icon-button" onClick={close} aria-label="Close search"><X size={19} /></button></div>
-        <div className="search-field"><Search size={19} /><input ref={input} type="search" placeholder="Search tutorials and resources" value={query} onChange={event => { setQuery(event.target.value); setActive(0) }} onKeyDown={keyboard} role="combobox" aria-label="Search tutorials and resources" aria-autocomplete="list" aria-expanded={open} aria-controls={`${id}-results`} aria-activedescendant={results[active] ? `${id}-result-${active}` : undefined} autoComplete="off" /></div>
+        <div className="search-field"><Search size={19} /><input ref={input} type="search" placeholder="Search every page" value={query} onChange={event => { setQuery(event.target.value); setActive(0) }} onKeyDown={keyboard} role="combobox" aria-label="Search every page" aria-autocomplete="list" aria-expanded={open} aria-controls={`${id}-results`} aria-activedescendant={results[active] ? `${id}-result-${active}` : undefined} autoComplete="off" /></div>
         <div className="search-results" id={`${id}-results`} role="listbox" aria-label="Search results">
           {results.map((entry, index) => {
             const resource = entry.href.startsWith('/resources?')
-            return <Link prefetch={false} className={`search-result ${active === index ? 'is-active' : ''}`} href={entry.href} key={entry.href} id={`${id}-result-${index}`} role="option" aria-selected={active === index} onClick={close} onMouseMove={() => setActive(index)}><span><strong>{resource ? entry.title : entry.section || entry.label}</strong><small>{resource ? `${entry.label} · Resources` : entry.section ? entry.title : entry.title !== entry.label ? entry.title : entry.href}</small></span><ArrowUpRight size={16} /></Link>
+            return <Link prefetch={false} className={`search-result ${active === index ? 'is-active' : ''}`} href={entry.href} key={entry.href} id={`${id}-result-${index}`} role="option" aria-selected={active === index} onClick={close} onMouseMove={() => setActive(index)}><span><strong>{resource ? entry.title : entry.section || entry.label}</strong><small>{resource ? `${entry.label} · Links` : entry.section ? entry.title : entry.title !== entry.label ? entry.title : entry.href}</small></span><ArrowUpRight size={16} /></Link>
           })}
         </div>
         <p className="search-status" role="status">{failed ? 'Search is unavailable. Try again.' : !entries ? 'Loading…' : results.length === 0 ? 'No results.' : `${results.length} results`}</p>

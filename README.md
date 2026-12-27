@@ -24,17 +24,17 @@ npm start
 ## Editing
 
 - `content/`: existing MDX articles, organized by route.
-- `data/site.json`: navigation, page definitions, old URL redirects, and homepage text.
+- `data/site.json`: the side menu (`navigation`), page definitions, home page films, and old URL redirects. Every page must appear once in `navigation`; the tests check this.
 - `data/resources.json`: resource links and their existing categories.
 - `components/`: shared layouts, search, media, tabs, code copying, and resource filtering.
-- `app/globals.css`: layout and light/dark palette.
+- `app/globals.css`: layout and the black and white palette.
 - `public/images/`: existing images.
 
 The development server regenerates search and image metadata when content, resource data, or images change. Generated files under `lib/generated/` and `public/search-index.json` are ignored by Git and rebuilt before checks and production builds.
 
 Old article URLs redirect to their new locations. Existing section IDs, including `parity` and `scp_2`, remain available.
 
-This overhaul preserves article wording and resource labels. The existing Website Maintenance article is retained for the later content pass; this README describes the current structure.
+The Website Maintenance article still describes an older version of the site; this README describes the current structure.
 
 ## Dependencies
 
